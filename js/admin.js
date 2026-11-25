@@ -130,7 +130,7 @@
                 name: "",
                 kind: "Oyun",
                 href: "/games",
-                logo: "/images/ttslogo1.png",
+                logo: "/images/ttslogo1.png?v=15",
                 summary: "",
                 blurb: "",
                 rating: "",
