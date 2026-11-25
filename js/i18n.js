@@ -1557,19 +1557,24 @@
             el.textContent = text("auth.login");
         });
         document.querySelectorAll("[data-i18n]").forEach(function (el) {
-            el.textContent = text(el.getAttribute("data-i18n"));
+            var value = text(el.getAttribute("data-i18n"));
+            if (value) el.textContent = value;
         });
         document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
-            el.innerHTML = text(el.getAttribute("data-i18n-html"));
+            var value = text(el.getAttribute("data-i18n-html"));
+            if (value) el.innerHTML = value;
         });
         document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
-            el.setAttribute("placeholder", text(el.getAttribute("data-i18n-placeholder")));
+            var value = text(el.getAttribute("data-i18n-placeholder"));
+            if (value) el.setAttribute("placeholder", value);
         });
         document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
-            el.setAttribute("aria-label", text(el.getAttribute("data-i18n-aria")));
+            var value = text(el.getAttribute("data-i18n-aria"));
+            if (value) el.setAttribute("aria-label", value);
         });
         document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
-            el.alt = text(el.getAttribute("data-i18n-alt"));
+            var value = text(el.getAttribute("data-i18n-alt"));
+            if (value) el.alt = value;
         });
 
         var button = document.querySelector("[data-lang-button]");
